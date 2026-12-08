@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
+Nome        : Aline Mariane Rincon
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1201
+Data        : 14/10/2026
+Objetivo    : Implementar operações de inserção, remoção, busca e percursos (infixo, prefixo e posfixo) em uma Árvore Binária de Pesquisa (ABP) com inteiros.
+Dificuldade : Média / Difícil (remoção de nós com dois filhos usando o antecessor e gerenciamento de ponteiros).
+Uso de IA   : Não.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
