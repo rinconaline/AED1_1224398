@@ -1,3 +1,14 @@
+C
+/* --------------------------------------------------------------------------
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
+Nome        : Aline Mariane Rincon
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1025
+Data        : 14/10/2026
+Objetivo    : Ordenar uma coleção de mármores e localizar a primeira ocorrência de valores consultados utilizando busca binária.
+Dificuldade : Fácil / Média (implementação da busca binária para encontrar a primeira ocorrência).
+Uso de IA   : Não.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
