@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
+Nome        : Aline Mariane Rincon
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1191
+Data        : 14/10/2026
+Objetivo    : Reconstruir o percurso pós-ordem de uma árvore binária a partir de seus percursos pré-ordem e em-ordem.
+Dificuldade : Média (recursão e manipulação de índices/substrings em árvores binárias).
+Uso de IA   : Não.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <string.h>
 
