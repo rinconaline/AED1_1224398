@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
+Nome        : Aline Mariane Rincon
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1069
+Data        : 14/10/2026
+Objetivo    : Contar a quantidade de diamantes formados por pares '<' e '>' em uma sequência utilizando uma pilha encadeada.
+Dificuldade : Fácil / Média (implementação de pilha dinâmica e limpeza de buffer/memória).
+Uso de IA   : Não.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
