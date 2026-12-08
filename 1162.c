@@ -4,42 +4,52 @@ Nome        : Aline Mariane Rincon
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1162
 Data        : 14/10/2026
-Objetivo    : Calcular o número mínimo de trocas adjacentes necessárias para ordenar os vagões de um trem utilizando o algoritmo Bubble Sort.
-Dificuldade : Fácil (aplicação direta do Bubble Sort para contagem de inversões).
+Objetivo    : Calcular o número mínimo de trocas adjacentes necessárias para ordenar os vagões de um trem.
+Dificuldade : Fácil
 Uso de IA   : Não.
 -------------------------------------------------------------------------- */
 #include <stdio.h>
 
-#define MAXL 55
+#define CAPACIDADE_MAX 55
 
-int main(void) {
-    int n;
-    if (scanf("%d", &n) != 1) {
-        return 0;
+int contar_inversoes(const int *sequencia, int tamanho) {
+    int total_movimentos = 0;
+    int atual = 0;
+
+    while (atual < tamanho - 1) {
+        int proximo = atual + 1;
+        while (proximo < tamanho) {
+            if (*(sequencia + atual) > *(sequencia + proximo)) {
+                total_movimentos++;
+            }
+            proximo++;
+        }
+        atual++;
     }
 
-    while (n--) {
-        int l;
-        scanf("%d", &l);
+    return total_movimentos;
+}
 
-        int vagoes[MAXL];
-        for (int i = 0; i < l; i++) {
-            scanf("%d", &vagoes[i]);
+int main(void) {
+    int casos_teste = 0;
+    int vagoes[CAPACIDADE_MAX];
+
+    if (scanf("%d", &casos_teste) != 1) {
+        return 1;
+    }
+
+    for (int caso = 0; caso < casos_teste; caso++) {
+        int qtd_vagoes = 0;
+        scanf("%d", &qtd_vagoes);
+
+        int idx = 0;
+        while (idx < qtd_vagoes) {
+            scanf("%d", &vagoes[idx]);
+            idx++;
         }
 
-        int trocas = 0;
-        for (int i = 0; i < l - 1; i++) {
-            for (int j = 0; j < l - 1 - i; j++) {
-                if (vagoes[j] > vagoes[j + 1]) {
-                    int temp = vagoes[j];
-                    vagoes[j] = vagoes[j + 1];
-                    vagoes[j + 1] = temp;
-                    trocas++;
-                }
-            }
-        }
-
-        printf("Optimal train swapping takes %d swaps.\n", trocas);
+        int resultado = contar_inversoes(vagoes, qtd_vagoes);
+        printf("Optimal train swapping takes %d swaps.\n", resultado);
     }
 
     return 0;
