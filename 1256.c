@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
+Nome        : Aline Mariane Rincon
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1256
+Data        : 14/10/2026
+Objetivo    : Implementar uma tabela hash utilizando endereçamento fechado (encadeamento externo com listas ligadas) para distribuir chaves pelo operador módulo e exibir cada lista.
+Dificuldade : Fácil / Média (manipulação de listas encadeadas e alocação dinâmica de ponteiros).
+Uso de IA   : Não.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
