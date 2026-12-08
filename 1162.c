@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
+Nome        : Aline Mariane Rincon
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1162
+Data        : 14/10/2026
+Objetivo    : Calcular o número mínimo de trocas adjacentes necessárias para ordenar os vagões de um trem utilizando o algoritmo Bubble Sort.
+Dificuldade : Fácil (aplicação direta do Bubble Sort para contagem de inversões).
+Uso de IA   : Não.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 
 #define MAXL 55
