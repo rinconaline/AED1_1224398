@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
+Nome        : Aline Mariane Rincon
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1123
+Data        : 14/10/2026
+Objetivo    : Encontrar o menor custo de pedágio até o destino final respeitando a rota obrigatória ao entrar nas cidades de serviço usando o algoritmo de Dijkstra.
+Dificuldade : Média (adaptação das transições do algoritmo de Dijkstra para a restrição da rota).
+Uso de IA   : Não.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 
 #define MAXN 255
